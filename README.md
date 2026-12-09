@@ -1,3 +1,2 @@
-pkg update && pkg upgrade -y
-pkg install nginx -y
-nginx
+pkg install cloudflared -y
+cloudflared tunnel --url http://localhost:8080
