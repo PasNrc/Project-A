@@ -1,2 +1,1 @@
-pkg install cloudflared -y
-cloudflared tunnel --url http://localhost:8080
+cp -r ~/storage/downloads/aiot_ตัวปรับปรุง.html/* $PREFIX/share/nginx/html/
