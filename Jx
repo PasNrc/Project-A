@@ -1,3 +1,6 @@
 cp /sdcard/Download/playit-linux-aarch64 ~/playit
 chmod +x ~/playit
 ./playit --stdout
+mkdir -p ~/playit-run
+./playit --socket ~/playit-run/playit.sock --stdout
+./playit --ipc-socket ~/playit-run/playit.sock --stdout
