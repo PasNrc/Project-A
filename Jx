@@ -1,6 +1,9 @@
-cp /sdcard/Download/playit-linux-aarch64 ~/playit
-chmod +x ~/playit
-./playit --stdout
-mkdir -p ~/playit-run
-./playit --socket ~/playit-run/playit.sock --stdout
-./playit --ipc-socket ~/playit-run/playit.sock --stdout
+mkdir -p /run/playit
+chmod 777 /run/playit
+rm -f /etc/resolv.conf
+echo "nameserver 8.8.8.8" > /etc/resolv.conf
+
+cd ~/playit
+./playit-linux-aarch64
+
+groupadd playit
