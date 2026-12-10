@@ -1,2 +1,4 @@
-apt update
-apt install -y java-25-amazon-corretto-jdk libxi6 libxtst6 libxrender1
+cd ~/mc-server/plugins
+rm -f Geyser-Spigot.jar floodgate-spigot.jar
+wget -O Geyser-Spigot.jar https://geysermc.org
+wget -O floodgate-spigot.jar https://geysermc.org
