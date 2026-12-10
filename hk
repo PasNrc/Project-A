@@ -2,6 +2,6 @@ cat << 'EOF' > /usr/local/bin/start-playit
 #!/bin/bash
 mkdir -p /run/playit && chmod 777 /run/playit
 echo "nameserver 8.8.8.8" > /etc/resolv.conf
-cd ~/playit && ./playit-linux-aarch64 --secret [รหัส_SECRET_KEY]
+cd ~/playit && ./playit-linux-aarch64 --secret 38418ca0646b6cce958356e92ed15e8c33feb6cf367a6b8028ddd07d65b64016
 EOF
 chmod +x /usr/local/bin/start-playit
