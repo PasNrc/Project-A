@@ -1,4 +1,2 @@
-curl -SsL https://github.io | gpg --dearmor | tee /etc/apt/trusted.gpg.d/playit.gpg >/dev/null
-echo "deb [signed-by=/etc/apt/trusted.gpg.d/playit.gpg] https://github.io ./" | tee /etc/apt/sources.list.d/playit-cloud.list
-apt update
-apt install playit -y
+rm -f ~/mc-server/plugins/playit-minecraft-plugin.jar
+cp /sdcard/Download/playit-minecraft-plugin*.jar ~/mc-server/plugins/playit-minecraft-plugin.jar
