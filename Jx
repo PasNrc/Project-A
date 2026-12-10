@@ -7,3 +7,5 @@ cd ~/playit
 ./playit-linux-aarch64
 
 groupadd playit
+
+./playit-linux-aarch64 --secret 38418ca0646b6cce958356e92ed15e8c33feb6cf367a6b8028ddd07d65b64016
