@@ -1,2 +1,3 @@
-rm -f ~/mc-server/plugins/playit-minecraft-plugin.jar
-cp /sdcard/Download/playit-minecraft-plugin*.jar ~/mc-server/plugins/playit-minecraft-plugin.jar
+cp /sdcard/Download/playit-linux-aarch64 ~/playit
+chmod +x ~/playit
+./playit --stdout
