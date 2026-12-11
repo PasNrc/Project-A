@@ -1,5 +1,6 @@
-sed -i 's/display-mode: BOSSBAR/display-mode: HUNGER_ALIGN/' ~/mc-server/plugins/SimpleThirst/config.yml
+cd ~/mc-server/plugins
+rm -rf SimpleThirst* AeternumSeasons* Aeternum*
+rm -f ~/mc-server/plugins/Geyser-Spigot/packs/Aeternum-Foods-Geyser-Bundle.zip
 
-sed -i 's/MaxVeinSize: 64/MaxVeinSize: 32/' ~/mc-server/plugins/VeinMiner/config.yml
-
-/season biomes OFF
+cd ~/mc-server
+rm -rf world world_nether world_the_end
