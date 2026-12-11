@@ -1,11 +1,2 @@
-mkdir -p /run/playit
-chmod 777 /run/playit
-rm -f /etc/resolv.conf
-echo "nameserver 8.8.8.8" > /etc/resolv.conf
-
-cd ~/playit
-./playit-linux-aarch64
-
-groupadd playit
-
-./playit-linux-aarch64 --secret 38418ca0646b6cce958356e92ed15e8c33feb6cf367a6b8028ddd07d65b64016
+sed -i 's/online-mode=true/online-mode=false/' ~/mc-server/server.properties
+grep "online-mode" ~/mc-server/server.properties
