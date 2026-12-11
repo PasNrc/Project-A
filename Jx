@@ -1,2 +1,2 @@
-sed -i 's/online-mode=true/online-mode=false/' ~/mc-server/server.properties
-grep "online-mode" ~/mc-server/server.properties
+mkdir -p ~/mc-server/plugins/Geyser-Spigot/packs
+cp /sdcard/Download/Aeternum-Foods-Geyser-Bundle.zip ~/mc-server/plugins/Geyser-Spigot/packs/
