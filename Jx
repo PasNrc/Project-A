@@ -1,2 +1,5 @@
-mkdir -p ~/mc-server/plugins/Geyser-Spigot/packs
-cp /sdcard/Download/Aeternum-Foods-Geyser-Bundle.zip ~/mc-server/plugins/Geyser-Spigot/packs/
+sed -i 's/display-mode: BOSSBAR/display-mode: HUNGER_ALIGN/' ~/mc-server/plugins/SimpleThirst/config.yml
+
+sed -i 's/MaxVeinSize: 64/MaxVeinSize: 32/' ~/mc-server/plugins/VeinMiner/config.yml
+
+/season biomes OFF
