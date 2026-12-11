@@ -1,1 +1,2 @@
-sed -i 's/display-mode: HUNGER_ALIGN/display-mode: ACTIONBAR/' ~/mc-server/plugins/SimpleThirst/config.yml
+sed -i 's/world-filter-mode:.*/world-filter-mode: DISABLED/' ~/mc-server/plugins/SimpleThirst/config.yml
+sed -i 's/display-mode:.*/display-mode: ACTIONBAR/' ~/mc-server/plugins/SimpleThirst/config.yml
