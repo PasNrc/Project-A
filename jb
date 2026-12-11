@@ -1,0 +1,1 @@
+sed -i 's/display-mode: HUNGER_ALIGN/display-mode: ACTIONBAR/' ~/mc-server/plugins/SimpleThirst/config.yml
