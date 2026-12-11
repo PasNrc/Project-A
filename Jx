@@ -1,6 +1,2 @@
-cd ~/mc-server/plugins
-rm -rf SimpleThirst* AeternumSeasons* Aeternum*
-rm -f ~/mc-server/plugins/Geyser-Spigot/packs/Aeternum-Foods-Geyser-Bundle.zip
-
-cd ~/mc-server
-rm -rf world world_nether world_the_end
+cp /sdcard/Download/FlameKnight_mob.yml ~/mc-server/plugins/MythicMobs/Mobs/
+cp /sdcard/Download/FlameKnight_skills.yml ~/mc-server/plugins/MythicMobs/Skills/
