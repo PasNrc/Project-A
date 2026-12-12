@@ -1,2 +1,3 @@
-cp /sdcard/Download/FlameKnight_mob.yml ~/mc-server/plugins/MythicMobs/Mobs/
-cp /sdcard/Download/FlameKnight_skills.yml ~/mc-server/plugins/MythicMobs/Skills/
+cd ~/mc-server/plugins/BetterStructures
+cp config.yml config.yml.bak
+sed -i 's/^distanceSurface: 27/distanceSurface: 16/; s/^distanceShallow: 22/distanceShallow: 35/; s/^distanceDeep: 22/distanceDeep: 35/' config.yml
